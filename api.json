@@ -1,0 +1,50 @@
+{
+  "id": "jeff-the-killer",
+  "name": "Jeff the Killer",
+  "category": "Modern Internet Folklore",
+  "type": "Creepypasta Character",
+  "version": "1.0.0",
+  "last_updated": "2026-01-14",
+  "locations": [
+    {
+      "name": "Internet/Global",
+      "region": "Online Community",
+      "country": "Worldwide",
+      "coordinates": null
+    }
+  ],
+  "origin": {
+    "culture": "Internet Culture",
+    "period": "2008-Present",
+    "source": "Creepypasta Communities"
+  },
+  "description": {
+    "short": "Viral creepypasta character featuring a pale-faced figure with a carved smile and the catchphrase 'Go to sleep.'",
+    "long": "Jeff the Killer is a creepypasta character that emerged around 2008, featuring a disturbing image of a pale face with black-rimmed eyes and a wide, carved smile. The associated story describes a teenager who becomes a serial killer after being disfigured. The character became one of the most recognizable creepypasta icons despite—or because of—the image's origins as a documented edited photograph. The viral image and catchphrase 'Go to sleep' spread widely across internet horror communities, inspiring countless derivatives, fanart, and discussions about the photo's origins."
+  },
+  "characteristics": [
+    "Pale white face",
+    "Wide carved smile",
+    "Black-rimmed eyes (no eyelids)",
+    "Catchphrase: 'Go to sleep'",
+    "Viral edited photograph",
+    "Teenage serial killer story",
+    "Internet horror icon"
+  ],
+  "status": {
+    "confirmed": false,
+    "explanation": "Documented fictional character created from an edited photograph, origins traced to internet image manipulation (2008+)",
+    "evidence_level": "Fictional Work"
+  },
+  "cultural_impact": {
+    "significance": "One of the most recognizable creepypasta characters in internet horror culture",
+    "modern_usage": "Widely shared in horror communities, Halloween costumes, fanart, and as internet horror example",
+    "folklore_type": "Modern Digital Legend"
+  },
+  "see_also": [
+    "creepypasta",
+    "slenderman",
+    "ben-drowned",
+    "scp-foundation"
+  ]
+}
