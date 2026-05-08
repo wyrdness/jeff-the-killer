@@ -1,150 +1,136 @@
 # Jeff the Killer
 
+> Jeff the Killer is a creepypasta character who became one of the most widely spread internet horror figures, depicted as a disfigured pale-skinned young man with a permanent grin who sneaks into homes at night to kill, whispering 'Go to sleep.'
+
+[![API Version](https://img.shields.io/badge/api-v1.1.0-blue)]() [![Last Updated](https://img.shields.io/badge/updated-2026-05-08-green)]() [![Sightings](https://img.shields.io/badge/sightings-0-orange)]() ![Status](https://img.shields.io/badge/status-active-blue)
+
+---
+## Quick Reference
+
+| Property | Value |
+|---|---|
+| **ID** | `jeff-the-killer` |
+| **Category** | URBAN_LEGEND |
+| **Subcategory** | Creepypasta character / internet horror |
+| **First recorded** | 2006-01-01 |
+| **Primary range** | An internet-born character with no geographic origin |
+| **Status** | active |
+
+---
 ## Overview
-**Jeff the Killer** is a viral creepypasta character featuring a pale-faced figure with a carved smile and the catchphrase "Go to sleep." The character emerged around 2008 and became one of the most recognizable icons of internet horror despite documented origins as an edited photograph.
 
-**Status**: Documented fictional creation (edited image)  
-**Category**: Modern Internet Folklore  
-**Period**: 2008-Present  
-**Origin**: Creepypasta Communities
+Jeff the Killer is one of the most prominent characters in internet creepypasta (online horror story) tradition. The character's widely-recognized form was established in August 2011 when a story was published on the Creepypasta Wiki by user 'GamefuelTV' (Josh Jordan), written by his brother Travis Jordan. The story describes Jeffrey Woods, a teenager who moves to a new neighborhood, is attacked by bullies at a birthday party, is doused with alcohol and bleach and set on fire, and becomes obsessed with his scarred disfigurement. He carves a permanent Glasgow-smile grin into his face, removes his eyelids, and becomes a nocturnal serial killer who breaks into homes at night to murder sleeping victims while whispering his catchphrase 'Go to sleep.' Visually, the character is depicted with bone-white skin, an unnaturally wide smile scar, hollow black eye sockets (from the removed eyelids), and long black hair. An earlier version of the character was posted by 'killerjeff' (Jeff Case from Auburndale, Florida) on Newgrounds in 2006 and on DeviantArt in 2011, though the widely-spread story is the 2011 Creepypasta Wiki version. Jeff the Killer became one of the 'big three' creepypasta characters alongside Slender Man and the Rake, generating numerous derivative characters including Jane the Killer, Homicidal Liu, and Nina the Killer. In April 2017, a real-world incident in Urbana, Ohio involved a 14-year-old who claimed a 'Jeff' alternate personality during a fatal stabbing; he was convicted of aggravated murder in 2019.
 
-## Description
+---
+## Names & Aliases
 
-### The Iconic Image
-The famous "Jeff the Killer" image shows:
-- Unnaturally pale white face
-- Wide, carved smile extending beyond normal mouth
-- Dark-rimmed eyes with no visible eyelids
-- Disturbing, uncanny valley effect
-- Black background
+| Name | Origin | Meaning |
+|---|---|---|
+| Jeffrey Woods | English / Internet | Character's canonical given name in the story |
 
-### The Story
-The accompanying creepypasta tells of Jeffrey Woods, a teenager who:
-- Moves to a new neighborhood with his family
-- Gets into an altercation with bullies
-- Suffers severe injuries (acid/bleach and fire in various versions)
-- Becomes disfigured with white skin and burned-off eyelids
-- Goes insane and carves a smile into his face
-- Becomes a serial killer who whispers "Go to sleep" to victims
+## Etymology
 
-### Known Origins
-Unlike traditional folklore, Jeff the Killer has documented origins:
-- **The Image**: Originally a manipulated photograph posted to internet forums
-- **Source Photo**: Traced to an edited image from around 2005-2008
-- **Editing**: Multiple filters and distortions applied to create unsettling effect
-- **Spread**: Viral dissemination through 4chan, Creepypasta Wiki, and horror forums
-- **Story Evolution**: Multiple versions of backstory created by different authors
+- **Origin**: Internet-born character, 2006–2011. The name 'Jeff the Killer' appears to be a simple descriptive construction: the given name Jeff (Jeffrey Woods) plus the character's role as a killer.
+- **Meaning**: No mythological etymology; the name is a modern fictional construction.
+- **First use**: 2006 (Newgrounds posting by 'killerjeff'); August 2011 (Creepypasta Wiki story by Travis Jordan)
 
-## Cultural Impact
+---
+## Related Phenomena
 
-### Viral Phenomenon
-Jeff the Killer became one of the "big three" creepypasta characters alongside Slenderman and the Rake:
-- **Recognition**: Instantly identifiable image
-- **Catchphrase**: "Go to sleep" entered internet horror lexicon
-- **Halloween**: Popular costume and reference
-- **Memes**: Both serious and parodic uses
-- **Fanworks**: Extensive fanart, fanfiction, and derivatives
+- [Slender Man](../slender-man/) — _similar_: Fellow 'big three' creepypasta character; internet-born supernatural horror figure
+- [The Rake](../the-rake/) — _similar_: Fellow 'big three' creepypasta character
+- [Jane the Killer](../jane-the-killer/) — _related_: Derivative character created in response to Jeff the Killer
 
-### Internet Horror Evolution
-The character represents a transition in internet horror:
-- From anonymous folklore to recognized fictional character
-- Acknowledgment of fictional nature while maintaining horror appeal
-- Community discussion about origins and authenticity
-- Meta-commentary on creepypasta quality and clichés
+---
+## Physical Description
 
-## Image Origins Investigation
+- **Morphology**: Human, disfigured. The character's appearance is explained within the story as the result of chemical burns and self-mutilation rather than supernatural origin.
 
-### Documented Timeline
-1. **Original Photo** (Pre-2008): Unedited source image exists
-2. **Early Edits** (2005-2008): Image manipulated with filters
-3. **Creepypasta Association** (2008): Story attached to viral image
-4. **Viral Spread** (2008-2011): Explosive growth across platforms
-5. **Origin Research** (2012+): Community investigation of source
+### Features
 
-### The Photo's Journey
-Internet researchers have traced the image through:
-- YouTube video compilations
-- Japanese horror image collections
-- Anonymous forum posts
-- Multiple edit generations
-- Various claimed "original" sources
+| Feature | Description | Frequency |
+|---|---|---|
+| Bone-white skin | Pale white skin described as a result of being burned and chemically treated | always |
+| Glasgow smile / permanent grin | Wide, carved smile cut into the face; corners of the mouth sliced upward | always |
+| No eyelids | Eyelids reportedly removed by the character himself, resulting in constantly open, unnaturally wide eyes | always |
+| Long black hair | Long dark hair, typically depicted hanging loosely | always |
+| Slender build | Usually depicted as a slim teenage male figure | common |
 
-### Why It Worked
-The image's effectiveness comes from:
-- **Uncanny Valley**: Almost human but fundamentally wrong
-- **Simplicity**: Easy to recreate and share
-- **Mystery**: Initial unknown origins added to mystique
-- **Accessibility**: Free to use and remix
+## Reported Abilities
 
-## Fiction vs. Folklore
+| Ability | Description | Frequency | Evidence |
+|---|---|---|---|
+| Stealth home intrusion | Sneaks into homes at night without detection, appearing at the bedside of sleeping victims | always | folklore |
+| Serial killing | Murders victims in their sleep; method varies but always preceded by the 'Go to sleep' catchphrase | always | folklore |
 
-### Documented Fiction
-Jeff the Killer differs from traditional folklore:
-- **Known Creation**: Image editing documented
-- **Multiple Authors**: Various story versions with different writers
-- **Acknowledged Fictional**: Community recognizes it as created content
-- **Traceable Spread**: Digital trail of dissemination
+## Behavior
 
-### Folklore Characteristics
-Despite known origins, exhibits folklore traits:
-- **Variation**: Story exists in multiple versions
-- **Oral Transmission**: Shared person-to-person online
-- **Cultural Function**: Modern campfire story for digital age
-- **Belief Suspension**: Readers engage despite knowing it's fiction
-- **Community Ownership**: No single "official" version
+- **Activity**: nocturnal
+- **Disposition**: aggressive
+- **Social structure**: solitary
+- **Habitat**: suburban homes, bedrooms of sleeping victims
+- **Diet**: Not specified
 
-## Criticism and Analysis
+---
+## Distribution
 
-### Quality Debates
-Jeff the Killer often cited in discussions of creepypasta quality:
-- **Cliché**: Considered a template for overused tropes
-- **Plot Holes**: Story criticized for logical inconsistencies
-- **Effectiveness**: Despite criticism, image remains effective horror
-- **Cultural Impact**: Influence outweighs literary quality
+An internet-born character with no geographic origin; the story is set in a generic American suburban context. The character's spread is global via internet platforms.
 
-### Psychological Elements
-Why the character resonates:
-- Disfigurement horror and body modification
-- Corruption of youth and innocence
-- Sleep vulnerability (attacks at night)
-- Predator-prey dynamics
-- Facial recognition distortion
 
-## Modern Status
+---
+## Historical Timeline
 
-### Community Perspective
-Current understanding in creepypasta communities:
-- Recognized as early internet horror
-- Viewed as both influential and dated
-- Often used as example of creepypasta evolution
-- Nostalgic reference for early 2010s internet culture
+| Date | Event | Significance |
+|---|---|---|
+| 2006-01-01 | User 'killerjeff' (Jeff Case, Auburndale, Florida) posts an early version of the character on Newgrounds | Earliest known iteration of the character |
+| 2011-08-01 | User 'GamefuelTV' (Josh Jordan) publishes the defining story on Creepypasta Wiki, written by his brother Travis Jordan | Establishes the canonical character description and story that spreads virally |
+| 2017-04-06 | Donovan Nicholas, 14, of Urbana, Ohio fatally stabs Heidi Taylor approximately 60 times and shoots her, later claiming an alternate 'Jeff' personality was responsible | Most significant real-world incident attributed to Jeff the Killer inspiration |
+| 2019-01-01 | Donovan Nicholas convicted of aggravated murder; released in 2023 following an Ohio Supreme Court ruling | Legal outcome of the 2017 incident |
 
-### Continued Presence
-Still actively referenced through:
-- Horror content compilations
-- Halloween and cosplay
-- Internet horror discussions
-- New fan interpretations
-- Parodies and meta-commentary
+## Evidence
 
-## Legacy
+### Photographic
 
-### Influence on Internet Horror
-Jeff the Killer helped establish:
-- Visual-based creepypasta (image + story format)
-- Character-driven horror narratives
-- Viral horror image aesthetics
-- Community investigation of origins
+| Name | Date | Description | Status |
+|---|---|---|---|
+| Original Jeff the Killer image |  | The characteristic pale-faced, wide-grinning image associated with Jeff the Killer; spread virally as a 'shock image' across internet platforms. | unverified |
 
-### Teaching Example
-Often used to discuss:
-- Evolution of digital folklore
-- Fiction vs. belief in internet age
-- Viral content mechanics
-- Horror aesthetics and effectiveness
+---
+## Theories & Explanations
 
-## See Also
-- [Creepypasta](../creepypasta/) - Internet horror fiction genre
-- [Slenderman](../slenderman/) - Similar viral horror character
-- [Ben Drowned](../ben-drowned/) - Related creepypasta
-- [SCP Foundation](../scp-foundation/) - Collaborative internet horror
+### Skeptical
+
+**Internet fiction as modern folklore** _(Internet culture scholars, Folklorists studying digital folklore)_
+
+Jeff the Killer is a work of deliberate fiction that achieved folkloric status through viral internet spread. Its persistence and evolution follow established patterns of urban legend transmission: the story is retold in new forms, derivative characters are generated, and it is occasionally mistaken for a genuine threat.
+
+
+## Popular Culture
+
+**Literature**: Original Creepypasta Wiki story (Travis Jordan / GamefuelTV, 2011); Numerous fan fiction derivatives
+
+**Film / TV**: Multiple YouTube short films and animations; Referenced in documentaries about creepypasta and internet horror
+
+**Games**: Jeff the Killer: Horror Game (various indie releases); Featured in multiple Roblox horror experiences
+
+**Other**: Jeff the Killer merchandise (unofficial); Fan art communities on DeviantArt and social media; Part of 'Creepypasta big three' alongside Slender Man and the Rake
+
+---
+## Sources
+
+See [SOURCES.md](SOURCES.md) for the complete bibliography.
+
+
+## How to Report a Sighting
+
+1. **GitHub Issue**: [Submit Sighting Report](../../issues/new?template=sighting_report.yml)
+2. Provide date, location, witnesses, description, conditions, and any evidence.
+
+---
+## License
+
+Content: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
+Data: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)  
+
+---
+_Auto-generated from `api.json`. Do not edit by hand — edit `api.json` and run `make repo-docs`._
